@@ -1,0 +1,5 @@
+name = "virtualaddress121"
+compatibility_date = "2026-07-14"
+main = "src/worker.js"
+
+assets = { directory = ".", not_found_handling = "none" }
